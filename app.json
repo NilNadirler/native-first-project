@@ -4,6 +4,7 @@
     "slug": "native-first-project",
     "version": "1.0.0",
     "orientation": "portrait",
+    "scheme": "nativefirstproject",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
@@ -20,6 +21,26 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "7189b359-d92a-4c1a-a97c-95394df612f5"
+      }
+    },
+    "owner": "nilnadirler",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/7189b359-d92a-4c1a-a97c-95394df612f5"
     }
   }
 }
